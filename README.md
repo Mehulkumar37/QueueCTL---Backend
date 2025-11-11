@@ -2,6 +2,9 @@
 
 A production-grade, CLI-based background job queue system built with Node.js. Manage background jobs with worker processes, automatic retries using exponential backoff, and a Dead Letter Queue (DLQ) for permanently failed jobs.
 
+## 🎥 Demo Video : 
+https://drive.google.com/file/d/18UAIYs9Xhvm7YY9BhcZ2o3QiosHT-1ze/view?usp=sharing
+
 ## 🚀 Features
 
 - ✅ **Job Management**: Enqueue, list, and track background jobs
@@ -313,7 +316,7 @@ These can be changed using the `queuectl config` commands.
 
 ## 🎥 Demo Video
 
-A working CLI demo video is available at: [Link to be added]
+A working CLI demo video is available at: https://drive.google.com/file/d/18UAIYs9Xhvm7YY9BhcZ2o3QiosHT-1ze/view?usp=sharing
 
 The demo showcases:
 - Enqueueing jobs
